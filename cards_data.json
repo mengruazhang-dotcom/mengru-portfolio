@@ -3,21 +3,21 @@
     "id": 0,
     "title": "AI 潜入每一场面试，助力面试官能力提升",
     "desc": "AI 根据面试官能力模型分析面试逐字稿，给面试官提供个性化发展建议，面试后推送",
-    "mediaUrl": "assets/upload_09f2b09f.bin?t=1780536890205",
+    "mediaUrl": "assets/upload_6b29bb20.bin?t=1780549354993",
     "tags": "<span class=\"card-tag ai\">AI</span><span class=\"card-tag hr\">HR</span>"
   },
   "1": {
     "id": 1,
-    "title": "AI 搭建 业 x 财 x 人 驾驶舱",
+    "title": "AI 搭建 业 × 财 × 人 驾驶舱",
     "desc": "AI 设计业财人一体看板，对动态数据进行洞察分析，辅助业务分析和决策。",
-    "mediaUrl": "assets/upload_67dc7de9.bin?t=1780537693596",
+    "mediaUrl": "assets/upload_687d8871.bin?t=1780549226662",
     "tags": "<span class=\"card-tag ai\">AI</span><span class=\"card-tag hr\">Automation</span>"
   },
   "2": {
     "id": 2,
-    "title": "AI 让新员工Landing更简单、高效",
-    "desc": "从入职第一天到试用期结束，全方位新员工Landing助手。",
-    "mediaUrl": "assets/upload_f15506b0.bin?t=1780537534687",
+    "title": "AI 让新员工 Landing 更简单、高效",
+    "desc": "从入职第一天到试用期结束，全方位新员工 Landing 助手。",
+    "mediaUrl": "assets/upload_15d5aaad.bin?t=1780549291797",
     "tags": "<span class=\"card-tag ai\">AI</span><span class=\"card-tag hr\">Workflow</span>"
   }
 }
