@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mengru Zhang | HR Digital & AI Portfolio</title>
+  <meta name="description" content="Mengru Zhang - 10+ years HRIS experience. Expert in HR digital transformation, SAP SF, Workday, and AI-powered HR solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=20260604e">
+</head>
+<body>
+
+<!-- ========== EDIT TOGGLE (fixed) ========== -->
+<script>
+function toggleEditMode() {
+  window.editMode = !window.editMode;
+  var btn = document.getElementById('editToggle');
+  var isEditing = window.editMode;
+  document.body.classList.toggle('editing', isEditing);
+  btn.innerHTML = isEditing ? '<i class="fas fa-eye"></i> 预览模式' : '<i class="fas fa-pen"></i> 编辑模式';
+  btn.classList.toggle('active', isEditing);
+}
+</script>
+<button id="editToggle" onclick="toggleEditMode()"><i class="fas fa-pen"></i> 编辑模式</button>
+
+<!-- ========== NAV ========== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">MZR</a>
+    <ul class="nav-links">
+      <li><a href="#about">关于</a></li>
+      <li><a href="#experience">经历</a></li>
+      <li><a href="#skills">技能</a></li>
+      <li><a href="#portfolio">AI 作品集</a></li>
+      <li><a href="#education">教育</a></li>
+      <li><a href="#contact" class="btn-nav">联系我</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-content">
+    <div class="hero-text">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1>Mengru Zhang<span class="accent">.</span></h1>
+      <h2>HR Digital & AI Transformation Leader</h2>
+      <p class="hero-desc">
+        10 年深耕人力资源数字化，从全球系统落地到 AI 场景破局。<br>
+        用技术重新定义人才管理的想象空间。
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary"><i class="fas fa-rocket"></i> 探索 AI 实践</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> 与我对话</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="avatar-ring">
+        <img src="assets/profile.jpg" alt="Mengru Zhang" class="avatar">
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint"><i class="fas fa-chevron-down"></i></a>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title">关于我 <span class="accent">/</span> About</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>穿梭于甲方与乙方之间，从 LG 化学的 HRBP 到埃森哲的全球项目实施，再到字节跳动前沿的 AI + HR 探索——每一程都在拓宽人力资源数字化的边界。</p>
+        <p>主导过台积电、蔚来汽车、大众汽车等标杆企业的 HR 系统落地，覆盖全球 10+ 国家、60000+ 员工。如今聚焦 AI 如何重塑招聘、培训、绩效等核心场景。</p>
+        <p>相信技术不只是工具，而是释放人力资本潜能的杠杆。擅长把复杂的系统方案翻译成客户听得懂的语言，把前沿的 AI 能力变成业务看得见的效果。</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">年行业深耕</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">8+</span>
+          <span class="stat-label">标杆项目交付</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">60K+</span>
+          <span class="stat-label">覆盖员工规模</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">国家与地区</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section id="experience" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">工作经历 <span class="accent">/</span> Experience</h2>
+    <div class="timeline">
+
+      <!-- ByteDance -->
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>字节跳动 ByteDance</h3>
+              <p class="timeline-role">项目经理 / 客户成功经理 &mdash; People Solution</p>
+            </div>
+            <span class="timeline-date">2024.1 &ndash; 至今</span>
+          </div>
+          <div class="timeline-detail">
+            <h4><i class="fas fa-brain"></i> AI + HR 场景创新</h4>
+            <ul>
+              <li>依托字节跳动前沿 AI 技术生态，为客户深度挖掘人力资源场景中的智能化机会——从招聘筛选到培训推荐，从绩效洞察到组织效能诊断。</li>
+              <li>辅导多家客户搭建 AI 专项小组，提供从场景识别、方案构建到落地验证的全链路赋能，推动 AI 从概念走向业务成果。</li>
+            </ul>
+            <h4><i class="fas fa-handshake"></i> KA 客户经营 &amp; 项目交付</h4>
+            <ul>
+              <li>面向中大型企业客户，以行业洞察和专业方案为纽带，构建长期信任关系，持续为客户创造可量化的人才管理价值。</li>
+              <li>统筹多个大型 People 系统实施项目，协调内外资源攻克复杂集成场景，确保项目如期高质量交付。</li>
+            </ul>
+            <div class="project-tag">
+              <span class="tag highlight"><i class="fas fa-car"></i> 蔚来汽车 NIO</span>
+              <span class="tag-desc">45000+ 人 | 覆盖全球 10+ 国家 | 年度标杆项目 | 实现全球统一流程与系统部署</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accenture -->
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>埃森哲 Accenture</h3>
+              <p class="timeline-role">项目经理 / 实施顾问 &mdash; SAP HCM</p>
+            </div>
+            <span class="timeline-date">2021.1 &ndash; 2024.1</span>
+          </div>
+          <div class="timeline-detail">
+            <h4><i class="fas fa-cogs"></i> 全球化 HR 系统架构与交付</h4>
+            <ul>
+              <li>为客户规划人力资源数字化蓝图，将复杂的跨国业务需求转化为可落地的系统方案，帮助 HR 完成从纸质流程到智能平台的跃迁。</li>
+              <li>主导 SF 系统全周期交付——从业务调研、蓝图设计到配置实现、集成对接和上线培训。</li>
+            </ul>
+            <h4><i class="fas fa-certificate"></i> Workday 认证 &amp; 产品思维</h4>
+            <ul>
+              <li>通过 Workday 官方企业认证，掌握核心人事、薪酬、报表及集成中心等核心模块。</li>
+              <li>半年的产品经理经历，培养了从用户视角定义需求、用原型驱动共识的能力。</li>
+            </ul>
+            <div class="project-tags">
+              <div class="project-tag">
+                <span class="tag"><i class="fas fa-microchip"></i> TSMC 台积电</span>
+                <span class="tag-desc">60000+ 人 | 全球半导体第一 | SF Learning 模块负责人 | CSUA 年度优秀项目</span>
+              </div>
+              <div class="project-tag">
+                <span class="tag"><i class="fas fa-industry"></i> VOLKSWAGEN 大众汽车</span>
+                <span class="tag-desc">60000+ 人 | 全球汽车前三 | 绩效管理模块 | 德国总部 Roll-out 中国区</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gaia Works -->
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>盖雅工厂 GaiaWorks</h3>
+              <p class="timeline-role">项目经理 / 实施顾问 &mdash; SAP 事业部</p>
+            </div>
+            <span class="timeline-date">2019.7 &ndash; 2021.1</span>
+          </div>
+          <div class="timeline-detail">
+            <ul>
+              <li>带领团队为中大型企业交付 SAP SF 全模块实施项目，从需求深挖到上线验收，确保每个环节精准落地。</li>
+              <li>深耕员工中心、目标绩效、继任发展等核心模块，服务零售、制造、新能源等多个行业客户。</li>
+            </ul>
+            <div class="project-tags">
+              <div class="project-tag">
+                <span class="tag">GreenWay 绿劲</span>
+                <span class="tag-desc">5000+ 人 | 项目经理 | SF 全模块 + HCM Payroll 一体化方案</span>
+              </div>
+              <div class="project-tag">
+                <span class="tag">Aikosolar 爱旭</span>
+                <span class="tag-desc">4000+ 人 | 核心顾问 | 新能源行业数字化转型</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LY.COM -->
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>同程旅行 LY.COM</h3>
+              <p class="timeline-role">HRIS &mdash; 人力资源部</p>
+            </div>
+            <span class="timeline-date">2017.6 &ndash; 2019.7</span>
+          </div>
+          <div class="timeline-detail">
+            <ul>
+              <li>主导企业大学学习平台的从 0 到 1 搭建，串联供应商完成需求调研、原型设计、测试验收与内部推广。</li>
+              <li>积累了第一批"用产品思维做 HR 项目"的实战经验。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- LG Chem -->
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>LG 化学 LG Chem</h3>
+              <p class="timeline-role">HRBP &mdash; 人力资源部</p>
+            </div>
+            <span class="timeline-date">2015.8 &ndash; 2017.6</span>
+          </div>
+          <div class="timeline-detail">
+            <ul>
+              <li>独立搭建技术中心培训体系，将分散的培训需求转化为系统化的运营方案。</li>
+              <li>参与胜任力模型构建与人才盘点项目，为管理层决策提供数据支撑。</li>
+              <li>为韩国总经理提供同声翻译，在跨文化沟通中磨炼了敏锐的商业嗅觉。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="section-title">核心技能 <span class="accent">/</span> Skills</h2>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <h3><i class="fas fa-brain"></i> AI &amp; 智能化</h3>
+        <div class="skill-tags">
+          <span class="skill-tag ai">AI 场景识别与挖掘</span>
+          <span class="skill-tag ai">智能化方案设计</span>
+          <span class="skill-tag ai">AI 团队赋能辅导</span>
+          <span class="skill-tag ai">LLM 应用实践</span>
+          <span class="skill-tag ai">自动化工作流设计</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3><i class="fas fa-server"></i> HR 数字化平台</h3>
+        <div class="skill-tags">
+          <span class="skill-tag sys">SAP SuccessFactors</span>
+          <span class="skill-tag sys">Workday</span>
+          <span class="skill-tag sys">飞书 People</span>
+          <span class="skill-tag sys">北森</span>
+          <span class="skill-tag sys">MOKA</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3><i class="fas fa-tasks"></i> 项目与咨询</h3>
+        <div class="skill-tags">
+          <span class="skill-tag pm">全球化项目交付</span>
+          <span class="skill-tag pm">多利益方协同管理</span>
+          <span class="skill-tag pm">系统集成架构设计</span>
+          <span class="skill-tag pm">HR 数据治理</span>
+          <span class="skill-tag pm">业务流程重塑</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3><i class="fas fa-language"></i> 跨文化沟通</h3>
+        <div class="skill-tags">
+          <span class="skill-tag lang">中文 · 母语</span>
+          <span class="skill-tag lang">韩语 · 商务流利</span>
+          <span class="skill-tag lang">英语 · 工作熟练</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== AI PORTFOLIO ========== -->
+<section id="portfolio" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">AI 作品集 <span class="accent">/</span> AI Portfolio</h2>
+    <p class="section-subtitle">将 AI 能力注入 HR 场景的真实实践与成果</p>
+
+    <div class="portfolio-grid">
+
+      <div class="portfolio-card" data-index="0">
+        <div class="card-media">
+          <div class="card-placeholder"><i class="fas fa-cloud-upload-alt"></i><span>点击上传截图</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-tags"><span class="card-tag ai">AI</span><span class="card-tag hr">HR</span></div>
+          <h3>AI 场景 1：在此填写标题</h3>
+          <p>在此填写场景描述：例如"用 AI 自动化 XXX 流程，效率提升 XX%"</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-index="1">
+        <div class="card-media">
+          <div class="card-placeholder"><i class="fas fa-cloud-upload-alt"></i><span>点击上传截图</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-tags"><span class="card-tag ai">AI</span><span class="card-tag hr">Automation</span></div>
+          <h3>AI 场景 2：在此填写标题</h3>
+          <p>在此填写场景描述。</p>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-index="2">
+        <div class="card-media">
+          <div class="card-placeholder"><i class="fas fa-cloud-upload-alt"></i><span>点击上传截图</span></div>
+        </div>
+        <div class="card-body">
+          <div class="card-tags"><span class="card-tag ai">AI</span><span class="card-tag hr">Workflow</span></div>
+          <h3>AI 场景 3：在此填写标题</h3>
+          <p>在此填写场景描述。</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== MODAL ========== -->
+<div id="modal" class="modal" onclick="closeModal(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal(event)"><i class="fas fa-times"></i></button>
+    <div class="modal-media" id="modal-media"></div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<!-- ========== EDUCATION ========== -->
+<section id="education" class="section">
+  <div class="container">
+    <h2 class="section-title">教育背景 <span class="accent">/</span> Education</h2>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-badge">985 · 硕士</div>
+        <h3>中山大学</h3>
+        <p class="edu-major">汉语国际教育</p>
+        <p class="edu-date">2013 &ndash; 2016</p>
+      </div>
+      <div class="edu-card">
+        <div class="edu-badge">211 · 本科</div>
+        <h3>延边大学</h3>
+        <p class="edu-major">朝鲜语</p>
+        <p class="edu-date">2009 &ndash; 2013</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">找到我 <span class="accent">/</span> Get in Touch</h2>
+    <div class="contact-grid">
+      <a href="mailto:zhangyu5230@126.com" class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <span>zhangyu5230@126.com</span>
+      </a>
+      <a href="tel:18944229962" class="contact-card">
+        <i class="fas fa-phone"></i>
+        <span>189 4422 9962</span>
+      </a>
+      <div class="contact-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>上海 / 远程</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="container footer-inner">
+    <p>&copy; 2026 Mengru Zhang. Built with <i class="fas fa-heart" style="color:#7c5cfc"></i> and AI.</p>
+  </div>
+</footer>
+
+<script src="script.js?v=20260604e"></script>
+</body>
+</html>
