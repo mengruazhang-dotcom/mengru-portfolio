@@ -143,6 +143,7 @@ function setCardMedia(mediaDiv, url, fileType) {
 
 // Load saved data on init
 (function initCards() {
+  var RELEASE_BASE = 'https://github.com/mengruazhang-dotcom/mengru-portfolio/releases/download/v1.0/';
   var data = loadCardData();
   var needsSave = false;
   document.querySelectorAll('.portfolio-card').forEach(function(card, i) {
@@ -157,6 +158,12 @@ function setCardMedia(mediaDiv, url, fileType) {
       } else {
         d.mediaUrl = d.mediaUrl.replace('.bin', '.png');
       }
+      needsSave = true;
+    }
+    // Convert local paths to GitHub Release URLs
+    if (d.mediaUrl && d.mediaUrl.indexOf('assets/upload_') !== -1 && d.mediaUrl.indexOf('github.com') === -1) {
+      var filename = d.mediaUrl.split('/').pop().split('?')[0];
+      d.mediaUrl = RELEASE_BASE + filename;
       needsSave = true;
     }
     if (d.mediaUrl && media) setCardMedia(media, d.mediaUrl, d.mediaType);
