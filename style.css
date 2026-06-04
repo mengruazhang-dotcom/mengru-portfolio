@@ -281,6 +281,7 @@ footer { padding: 32px 0; text-align: center; color: var(--text-dim); font-size:
 .fade-in.visible { opacity: 1; transform: translateY(0); }
 
 /* ===== EDIT MODE ===== */
+html.production #editToggle { display: none !important; }
 #editToggle {
   position: fixed; bottom: 24px; right: 24px; z-index: 99999;
   background: linear-gradient(135deg, var(--accent), var(--ai-glow));
